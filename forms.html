@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Forms</title>
+</head>
+<body>
+    <section id="simple-form">
+        <h2>Simple Form</h2>
+        <!--the form element -->
+        <form method="post"
+        action="process.php"
+        enctype="multipart/form-data"
+        id="simple-form"
+        name="simple-form"
+        class="forms">
+        <div class="form-group">
+            <label for="username">username</label>
+            <input type="text" id="username" name="Username" required>
+        </div>
+            <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="Password" required>
+            </div>
+            <div class="form-group">
+                <input type="submit" name="login" value="Login">
+                <input type="reset" name="reset" value="Clear">
+    </form>
+    </section>
+    <section id="chicken-recipe-form">
+        <h2>Chicken Recipe</h2>
+        <form method="post" action="process2.php">
+            <div class="form-group">
+            <label for="recipe-title">Recipe Title</label>
+            <input id="recipe-title" type="text"name="recipe-title"required>
+            </div>
+
+            <div class="form-group">
+            <label for="dry-ingredients">Dry Ingredients</label>
+            <input type="checkbox" name="dry-ingridients" id="dry-ingridients" value="salt" required> Salt
+            <input type="checkbox" name="dry-ingridients" id="dry-ingridients" value="pepper" required> Pepper
+            <input type="checkbox" name="dry-ingridients" id="dry-ingridients" value="paprika" required> Paprika
+            </div>
+
+            <div class="form-group">
+            <label for="grilled">Grilled</label>
+            <input type="radio" name="grilled" id="grilled" value="1" required> Yes
+            <input type="radio" name="grilled" id="grilled" value="0" required> No
+            </div>
+
+            <div class="form-group">
+            <label for="steps">Steps</label>
+            <textarea id="steps" name="steps" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Submit Recipe">
+                <input type="reset" value="Clear">
+            </div>
+        </form> 
+    </section>
+</body>
+</html>
+
+
+           
