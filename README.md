@@ -26,7 +26,7 @@ php/
     <tr>
       <td><b>I am a detailed-oriented student with a passion of exploring new things.</b></td>
       <td width="50%" rowspan="4">
-        <img alt="Photo" src="c:\Users\rhoda\Downloads\woman.png" />
+        <img alt="Photo" src="woman.png" />
       </td>
     </tr>
     <tr>
