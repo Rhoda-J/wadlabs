@@ -200,7 +200,7 @@ section:hover{
     border-left-color: var(--col-cyan);
 }
 
-p{
+p, h4{
     color: var(--col-cream);
 }
 
@@ -218,4 +218,28 @@ h2{
     border-bottom-color: var(--col-amber);
     border-bottom-style: solid;
     border-bottom-width: 2px;
+}
+
+main ul{
+    padding-left: 24px;
+    color: var(--col-cream);
+}
+
+main li{
+    margin-left: 4px;
+}
+
+/*pseudo class selector*/
+li:first-child{
+    color: var(--col-pink-soft);
+    font-weight: bold;
+}
+
+/*pseudo-element selector (part of an element)*/
+main li::marker{
+    color: var(--col-cyan);
+}
+
+main ol li::marker{
+    color: var(--col-coral);
 }
