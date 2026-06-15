@@ -141,14 +141,16 @@ bbit_2b_students=[
 //print out the names of the students in bbit_2b_students
 bbit_2b_students.forEach(function(student){
     console.log(student.name);
-    console.log(student.adm);
-});//@TODO:Showing looping of objects
+});
+
+//@TODO:Showing looping of objects
 
 //getting the keys of an object as an array
-console.log(student)
+//console.log(student.keys());
+console.log(Object.keys(student));
 
 //geting the values of an object as an array
-console.log(student.values());
+console.log(Object.values(student));
 
 //getting both keys and values of an object as an array
-console.log(student.entries());
+console.log(Object.entries(student));
