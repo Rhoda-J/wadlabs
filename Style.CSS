@@ -15,6 +15,7 @@
 It is the highest-level element on the page.
 Variables defined here become available everywhere in the stylesheet.
 */
+
 :root {
 
     /* ===============================
@@ -62,124 +63,87 @@ Variables defined here become available everywhere in the stylesheet.
     /* Secondary muted text */
     --col-muted: #7ea0b3;
 }
+
 body{
-    font-family: 'Instrument Sans', sans-serif;
+    font-family: 'Slabo 27px', serif;
     font-size: 16px;
-    font-weight: 400;/* normal, bold*/
-    background-color: var(--col-cream);
-    /*shorthand*/ 
-    margin:0;
-    /*long hand version*/
-    margin-top:0;
-    margin-right:0;
-    margin-bottom:0;
-    margin-left:0;
-    
-    line-height: 1.7;
+    font-weight: 400;
+    font-style: normal;
 }
-/*group selector*/
+
 h1, h2{
-    font-family: 'Young Serif', serif;
+    font-family: 'Ultra', sans-serif;
+}
+header > b{
+    color: var(--col-sunset);
+    letter-spacing: 2px;
+    font-size: 0.95em;
 }
 
 header{
-    /*box model (padding)*/
-   padding-top: 50px;
-   padding-bottom: 20px;
-   
-   /*box model (border)*/
-   border-bottom-width: 2px;
-   border-bottom-style: solid;
-   border-bottom-color: var(--col-cyan);
-
-   text-align: center;
+    padding-top: 5px;
+    padding-bottom: 20px;
+    border-bottom-width: 2px;
+    border-bottom-style: solid;
+    border-bottom-color: var(--col-cyan);
+    text-align: center;
 }
-/*various ways of selecting the main heading (h1) given our html
-h1(element)
-#mainHeading(id)
-.headings(class),
-descendant selector(all elements within another element)
-*/
+
 header h1{
-    /*
-    |   units
-    */
-    font-size: 3.5em; /*3.5*16px   ,parent font size*/
+    font-size: 3.5em;
     letter-spacing: 8px;
     text-transform: uppercase;
-    color: var(--col-coral);
-    /*box model*/
+    color: var(--col-cyan-light);
     margin-left: 8px;
     margin-bottom: 0;
     margin-top: 0;
     margin-right: 0;
-
     font-weight: normal;
-}
-/*
-direct child selector
-b
-*/
-header > b{
-    color: var(--col-sunset);
-    letter-spacing: 2px;
-    font-size: 0.95em;/*relative to the parent font size*/
-
+    
 }
 
 nav{
     margin-top: 10px;
 }
-/*what selector is this?*/
-nav ul{
-list-style: none;
-padding: 0;/*all padding- top, right, bottom, left - 0*/
-margin: 0;/*all margin*/
 
-/*change the display of this element to flex*/
-display: flex;
-justify-content: center;
-gap: 10px;
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    align-items: center;
 }
-/*what selector is this?*/
-/*instead of using this, what other way could we select the 
-a tag given our elements in index.html
-*/
+
 nav ul li a{
-    color: var(--col-bg-deep);
     text-decoration: none;
+    color: var(--col-coral);
     font-size: 1.1em;
     letter-spacing: 2px;
     text-transform: uppercase;
-    /*what regions do each of the four padding areas have
-    padding-top?
-    padding-bottom?
-    padding-right?
-    padding-left?
-    */
     padding: 8px 18px;
-    border: 1px solid var(--col-cyan-light);
-    /*long hand border rule*/
+    border: 1px solid var(--col-cyan);
     border-width: 1px;
     border-style: solid;
-    border-color: var(--col-cyan-light);
-    border-radius: 8px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
 }
-/*pseudo class selectors - hover, :root*/
+
 nav ul li a:hover{
     background-color: var(--col-cyan);
+    color: var(--col-bg-deep);
     border-color: var(--col-pink-soft);
 }
 
 main{
-/*responsive 0-960px*/
     max-width: 960px;
-
+    margin: 40px auto;
+    padding: 0 20px;
     margin-right: auto;
     margin-left: auto;
     margin-top: 20px;
     margin-bottom: 20px;
-
 }
 
 section{
@@ -187,58 +151,60 @@ section{
     padding: 32px;
     background-color: var(--col-bg-light);
     border-radius: 5px;
-    border-left-style: solid;
+    border-left: solid;
     border-left-color: var(--col-coral);
-    border-left-width: 7px;
-    /*transitions*/
+    border-left-width: 4px;
     transition-property: border-color;
     transition-duration: 2s;
     transition-timing-function: ease;
-    /*shorthand*/
-    transition: border-color 2s ease;
 }
 
 section:hover{
-    border-left-color: var(--col-cyan);
+    border-left-color: var(--col-cyan);;
 }
 
 p, h4{
     color: var(--col-cream);
+    line-height: 1.6;
 }
 
 h5{
     color: var(--col-amber);
+    font-size: 0.9em;
+    letter-spacing: 1px;
 }
 
 main b{
+    color: var(--col-coral);
+}
+
+main i{
     color: var(--col-cyan);
 }
 
 h2{
     color: var(--col-sunset);
-    border-bottom: 2px solid var(--col-amber);
+    border-bottom: 1px solid var(--col-amber);
     border-bottom-color: var(--col-amber);
-    border-bottom-style: solid;
     border-bottom-width: 2px;
+    border-bottom-style: solid;
 }
 
-main ul{
+main ul, main ol{
     padding-left: 24px;
     color: var(--col-cream);
+    
 }
-
 main li{
     margin-left: 4px;
 }
 
-/*pseudo class selector (state)*/
-section li:first-child{
-    color: var(--col-pink-soft);
+li:first-child{
+    color: var(--col-cyan);
     font-weight: bold;
 }
 
-/*pseudo-element selector (part of an element)*/
-main li::marker{
+main ul li::marker{
     color: var(--col-cyan);
 }
 
@@ -247,38 +213,44 @@ main ol li::marker{
 }
 
 img{
-    max-width: 100%;/*parent*/
+    max-width: 100%;
+    height: auto;
     border-radius: 10px;
 }
+
 footer{
     text-align: center;
-    
+    padding: 20px 0;
+    background-color: var(--col-bg-mid);
+    color: var(--col-muted);
 }
+
 footer p{
     color: var(--col-muted);
 }
 
 hr{
-    border: 1 px solid var(--col-cyan);
+    border: 1px solid var(--col-cyan);
+    border-top: 1px solid var(--col-amber);
+    margin: 40px 0;
 }
-/*character grid*/
+
 .characters-grid{
-    display:grid;
+    display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10px;
 }
 
 article h4{
-    border-bottom: 2px solid var(--col-coral);
+    border-bottom: 2px solid var(--col-cyan);
 }
 
 main{
     padding-left: 10px;
     padding-right: 10px;
 }
-
 /* ============================================================
-   RESPONSIVE BREAKPOINT RANGES (Width)
+   RESPONSIVE BREAKPOINT RANGES
    ------------------------------------------------------------
    Small Mobile  :   0px   → 480px
    Large Mobile  : 481px   → 600px
@@ -292,47 +264,218 @@ main{
    ============================================================ */
 
 
-/* Mobile Devices */
+/* Small Mobile Devices */
 @media screen and (max-width: 600px) {
+    body{
+        background-color: var(--col-bg-deep);
+    }
+
     .characters-grid{
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr ;
     }
 
     nav ul{
-        flex-direction: column;
-        padding: 10px;
+        flex-direction: column; 
     }
 
     nav ul li a{
         display: block;
+
     }
-
-
-
+   
 }
 
 
-/* Large Mobile Devices */
+/* Large Mobile Devices *
 @media screen and (min-width: 481px) and (max-width: 600px) {
+    body{
+        background-color: var(--col-bg-mid);
+    }
+    .characters-grid{
+        grid-template-columns: 1fr;
+    }
 
-   }
+}
 
 
 /* Tablets */
 @media screen and (min-width: 601px) and (max-width: 768px) {
     body{
-     background-color: purple;
+        background-color: var(--col-bg-light);
     }
 }
 
 
 /* Small Laptops */
-@media screen and (min-width: 769px) and (max-width: 1023px) {}
+@media screen and (min-width: 769px) and (max-width: 1023px) {
+    body{
+        background-color: var(--col-bg-light);
+    }
+}
 
 
 /* Desktop Screens */
-@media screen and (min-width: 1024px) and (max-width: 1279px) {}
+@media screen and (min-width: 1024px) and (max-width: 1279px) {
+    body{
+        background-color: var(--col-bg-light);
+    }
+}
 
 
 /* Wide Screens */
-@media screen and (min-width: 1280px) {}
+@media screen and (min-width: 1280px) {
+    body{
+        background-color: var(--col-bg-light);
+    }
+}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.tagline {
+    color: var(--col-bg-deep);
+    margin: 0 10px 10px;
+}
+
+nav ul {
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    display: inline-block;
+}
+
+img {
+    display: block;
+}
+
+.section-highlight {
+    border-left-color: var(--col-cyan) !important;
+    box-shadow: 0 0 18px rgba(0, 213, 216, 0.35);
+}
+
+p, h4, label, code {
+    color: var(--col-cream);
+}
+
+.lab-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.lab-card {
+    background-color: rgba(8, 19, 31, 0.65);
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid rgba(79, 246, 234, 0.25);
+}
+
+button {
+    background-color: var(--col-coral);
+    color: var(--col-cream);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    margin: 6px 4px 6px 0;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+button:hover {
+    background-color: var(--col-sunset);
+    color: var(--col-bg-deep);
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0 14px;
+    border: 2px solid var(--col-cyan-light);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.form-row input {
+    flex: 1;
+}
+
+.dynamic-list {
+    padding-left: 0;
+    list-style: none;
+}
+
+.dynamic-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background-color: rgba(8, 19, 31, 0.65);
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.delete-btn {
+    background-color: var(--col-bg-deep);
+    border: 1px solid var(--col-coral);
+}
+
+.output-box {
+    margin-top: 18px;
+    padding: 16px;
+    background-color: rgba(8, 19, 31, 0.65);
+    color: var(--col-cream);
+    border-radius: 8px;
+    border: 1px solid var(--col-cyan-light);
+}
+
+.success-text {
+    color: var(--col-cyan-light);
+    font-weight: 700;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Update your existing mobile media query with these additions */
+@media screen and (max-width: 730px) {
+   .lab-grid {
+        grid-template-columns: 1fr;
+   }
+
+   header h1 {
+        font-size: 2.1em;
+        letter-spacing: 3px;
+   }
+
+   section {
+        padding: 20px;
+   }
+
+   .form-row {
+        flex-direction: column;
+   }
+
+   .form-row button {
+        width: 100%;
+   }
+
+   .dynamic-list li {
+        flex-direction: column;
+        align-items: stretch;
+   }
+}
